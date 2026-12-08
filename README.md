@@ -116,9 +116,8 @@ cancer-risk-prediction/
 
 ## Acknowledgements and references
 
-Collaborative B.Tech. Project Phase-I, SASTRA Deemed to be University (2026–27), by Sivaranjani G and Shakti Sivakumar, under the guidance of Dr. Sumathi M.
+Collaborative Project by Sivaranjani G and Shakti Sivakumar
 
-- Ahmed, M. A., AbdelMoety, A., & Soliman, A. M. A. (2025). Predicting cancer risk using machine learning on lifestyle and genetic data. *Scientific Reports*, 15, 30458. https://doi.org/10.1038/s41598-025-15656-8
 - El Kharoua, R. (2024). Cancer Prediction Dataset. https://doi.org/10.34740/KAGGLE/DSV/8651738
 
 For educational and research demonstration only; not for medical decision-making.
