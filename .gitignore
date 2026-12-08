@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+catboost_info/
+*.pkl
+The_Cancer_data_1500_V2.csv
